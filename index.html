@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ===== SEO BASICS ===== -->
+  <title>مطاعم الخطيب صنعاء | بروست، مندي، شاورما، بيتزا</title>
+  <meta name="description" content="مطاعم الخطيب في صنعاء — أشهى البروست والمندي والشاورما والبيتزا والمأكولات البحرية. توصيل سريع لجميع أحياء صنعاء. اتصل: 400021" />
+  <meta name="keywords" content="مطعم الخطيب, مطاعم صنعاء, بروست صنعاء, مندي صنعاء, شاورما صنعاء, توصيل طعام صنعاء, alkhateeb restaurant sanaa" />
+  <meta name="author" content="مطاعم الخطيب" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://alkhateeb-restaurant.netlify.app/" />
+
+  <!-- ===== OPEN GRAPH (مشاركة على واتساب وفيسبوك) ===== -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="مطاعم الخطيب صنعاء" />
+  <meta property="og:description" content="أشهى البروست والمندي والشاورما في صنعاء. توصيل سريع — اتصل: 400021" />
+  <meta property="og:image" content="images/hero-bg.jpg" />
+  <meta property="og:url" content="https://alkhateeb-restaurant.netlify.app/" />
+  <meta property="og:locale" content="ar_YE" />
+
+  <!-- ===== SCHEMA MARKUP (يخبر Google أن الموقع لمطعم) ===== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "مطاعم الخطيب",
+    "alternateName": "Al-Khatib Restaurant",
+    "description": "أشهى البروست والمندي والشاورما والبيتزا والمأكولات البحرية في صنعاء",
+    "url": "https://alkhateeb-restaurant.netlify.app/",
+    "telephone": "+967-400021",
+    "servesCuisine": ["يمني", "عربي", "وجبات سريعة"],
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "شارع الستين",
+      "addressLocality": "صنعاء",
+      "addressCountry": "YE"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 15.369,
+      "longitude": 44.19
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+      "opens": "08:00",
+      "closes": "24:00"
+    },
+    "contactPoint": [
+      { "@type": "ContactPoint", "telephone": "+967-400021", "contactType": "customer service" },
+      { "@type": "ContactPoint", "telephone": "+967-777749224", "contactType": "customer service" },
+      { "@type": "ContactPoint", "telephone": "+967-777749225", "contactType": "customer service" }
+    ],
+    "sameAs": [
+      "https://www.facebook.com/alkateebres",
+      "https://www.instagram.com/alkateebres"
+    ]
+  }
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <span class="logo-num">١</span>
+        <span class="logo-text">مطاعم الخطيب</span>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero">الرئيسية</a></li>
+        <li><a href="#about">عن المطعم</a></li>
+        <li><a href="#menu">القائمة</a></li>
+        <li><a href="#gallery">صور الأطباق</a></li>
+        <li><a href="#contact">التواصل</a></li>
+      </ul>
+      <button class="order-btn"><i class="fa-solid fa-phone"></i> اطلب الآن</button>
+      <button class="hamburger" id="hamburger"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-logo-wrap">
+        <img src="images/logo.jpg" alt="شعار مطاعم الخطيب" class="hero-logo" />
+      </div>
+      <p class="hero-tag">أشهر مطاعم صنعاء منذ عقود</p>
+      <h1 class="hero-title">مطاعم <span>الخطيب</span></h1>
+      <p class="hero-subtitle">اسم يتلألأ في عالم المأكولات — نكهة أصيلة، خدمة سريعة، وجودة لا تُنافَس</p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn-primary">تصفح القائمة</a>
+        <a href="tel:400021" class="btn-ghost"><i class="fa-solid fa-phone-volume"></i> 400021</a>
+      </div>
+      <div class="hero-badges">
+        <div class="badge"><i class="fa-solid fa-truck-fast"></i><span>توصيل سريع</span></div>
+        <div class="badge"><i class="fa-solid fa-star"></i><span>أفضل تقييم</span></div>
+        <div class="badge"><i class="fa-solid fa-shop"></i><span>فروع متعددة</span></div>
+      </div>
+    </div>
+    <div class="hero-scroll"><i class="fa-solid fa-chevron-down"></i></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-wrap">
+          <div class="about-img-frame">
+            <img src="images/gallery-inside.jpg" alt="مطعم الخطيب" />
+          </div>
+          <div class="about-stat-card">
+            <span class="stat-num">٣٠+</span>
+            <span class="stat-label">سنة من الخبرة</span>
+          </div>
+        </div>
+        <div class="about-text">
+          <p class="section-eyebrow">من نحن</p>
+          <h2 class="section-title">اسم راسخ في قلب صنعاء</h2>
+          <p>مطاعم الخطيب واحدة من أعرق المطاعم اليمنية، تقدم أشهى الأطباق الشعبية الأصيلة إلى جانب البروست والشاورما والبيتزا والمأكولات البحرية. نحن نؤمن بأن الطعام الجيد يجمع العائلات ويصنع الذكريات.</p>
+          <p>فروعنا في الستين الغربي، شارع تعز (جولة ٤٥)، وجسر المالية — جميعها تنبض بنفس الجودة والدفء.</p>
+          <div class="about-features">
+            <div class="feat"><i class="fa-solid fa-check-circle"></i> مكونات طازجة يومياً</div>
+            <div class="feat"><i class="fa-solid fa-check-circle"></i> قسم عائلي مريح</div>
+            <div class="feat"><i class="fa-solid fa-check-circle"></i> توصيل لجميع أحياء صنعاء</div>
+            <div class="feat"><i class="fa-solid fa-check-circle"></i> تطبيق للطلب الإلكتروني</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="menu-section" id="menu">
+    <div class="container">
+      <p class="section-eyebrow">قائمة الطعام</p>
+      <h2 class="section-title">اختر من تشكيلتنا الواسعة</h2>
+      <p class="section-sub">أسعار بالريال اليمني — يُرجى التحقق من أحدث الأسعار عند الطلب</p>
+
+      <!-- TABS -->
+      <div class="tabs" id="tabs">
+        <button class="tab active" data-cat="all">الكل</button>
+        <button class="tab" data-cat="broast">البروست</button>
+        <button class="tab" data-cat="shawarma">الشاورما والبرجر</button>
+        <button class="tab" data-cat="mandi">المندي والحنيذ</button>
+        <button class="tab" data-cat="pizza">البيتزا</button>
+        <button class="tab" data-cat="sea">المأكولات البحرية</button>
+        <button class="tab" data-cat="shaabi">الأكلات الشعبية</button>
+        <button class="tab" data-cat="grills">المشاوي</button>
+        <button class="tab" data-cat="sweets">الحلويات والمشروبات</button>
+      </div>
+
+      <div class="menu-grid" id="menuGrid">
+
+        <!-- BROAST -->
+        <div class="menu-card" data-cat="broast">
+          <div class="menu-img-wrap">
+            <img src="images/broast-2.jpg" alt="دجاج بروست ٢ قطع" />
+            <span class="menu-tag">بروست</span>
+          </div>
+          <div class="menu-info">
+            <h3>دجاج بروست ٢ قطع</h3>
+            <p>قطعتان من أشهى البروست المقرمش بالتوابل السرية</p>
+            <div class="menu-footer"><span class="price">٢٢٠٠ ر.ي</span><button class="add-btn"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="broast">
+          <div class="menu-img-wrap">
+            <img src="images/broast-4.jpg" alt="دجاج بروست ٤ قطع" />
+            <span class="menu-tag">بروست</span>
+          </div>
+          <div class="menu-info">
+            <h3>دجاج بروست ٤ قطع</h3>
+            <p>وجبة عائلية كاملة من البروست الذهبي المقرمش</p>
+            <div class="menu-footer"><span class="price">٤٢٠٠ ر.ي</span><button class="add-btn"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="broast">
+          <div class="menu-img-wrap">
+            <img src="images/broast-8.jpg" alt="دجاج بروست ٨ قطع" />
+            <span class="menu-tag">بروست</span>
+          </div>
+          <div class="menu-info">
+            <h3>دجاج بروست ٨ قطع</h3>
+            <p>طبق العائلة الكبير — كافٍ للجميع</p>
+            <div class="menu-footer"><span class="price">٨٠٠٠ ر.ي</span><button class="add-btn"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+        </div>
+
+        <!-- SHAWARMA & BURGER -->
+        <div class="menu-card" data-cat="shawarma">
+          <div class="menu-img-wrap">
+            <img src="images/shawarma.jpg" alt="شاورما دجاج" />
+            <span class="menu-tag">شاورما</span>
+          </div>
+          <div class="menu-info">
+            <h3>شاورما دجاج</h3>
+            <p>شاورما دجاج طازجة مع الصوص والخضار الطازجة</p>
+            <div class="menu-footer"><span class="price">٨٠٠ ر.ي</span><button class="add-btn"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="shawarma">
+          <div class="menu-img-wrap">
+            <img src="images/burger-chicken.jpg" alt="برجر دجاج الخطيب" />
+            <span class="menu-tag">برجر</span>
+          </div>
+          <div class="menu-info">
+            <h3>برجر دجاج الخطيب</h3>
+            <p>برجر دجاج مقرمش بصلصة الخطيب الخاصة</p>
+            <div class="menu-footer"><span class="price">١٢٠٠ ر.ي</span><button class="add-btn"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="shawarma">
+          <div class="menu-img-wrap">
+            <img src="images/burger-meat.jpg" alt="برجر لحم دبل" />
+            <span class="menu-tag">برجر</span>
+          </div>
+          <div class="menu-info">
+            <h3>برجر لحم دبل</h3>
+            <p>برجر لحم بقري مزدوج مع الجبن والخضار الطازجة</p>
+            <div class="menu-footer"><span class="price">١٨٠٠ ر.ي</span><button class="add-btn"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+        </div>
+
+        <!-- MANDI & HANEEDH -->
+        <div class="menu-card" data-cat="mandi">
+          <div class="menu-img-wrap">
+            <img src="images/mandi-chicken.jpg" alt="مندي دجاج" />
+            <span class="menu-tag hot-tag">الأكثر طلباً</span>
+          </div>
+          <div class="menu-info">
+            <h3>مندي دجاج</h3>
+            <p>دجاج مندي يمني أصيل بأرز البسمتي العطري</p>
+            <div class="menu-footer"><span class="price">٢٢٠٠ ر.ي</span><button class="add-btn"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="mandi">
+          <div class="menu-img-wrap">
+            <img src="images/haneedh.jpg" alt="دجاج حنيذ" />
+            <span class="menu-tag">حنيذ</span>
+          </div>
+          <div class="menu-info">
+            <h3>دجاج حنيذ</h3>
+            <p>دجاج حنيذ يمني مع الرز الأبيض والمرق الشهي</p>
+            <div class="menu-footer"><span class="price">١٦٠٠ ر.ي</span><button class="add-btn"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="mandi">
+          <div class="menu-img-wrap">
+            <img src="images/meat-pressure.jpg" alt="لحم مضغوط مع الرز" />
+            <span class="menu-tag">ضغوط</span>
+          </div>
+          <div class="menu-info">
+            <h3>لحم مضغوط مع الرز</h3>
+            <p>لحم طري مطبوخ على البخار مع الرز العطري</p>
+            <div class="menu-footer"><span class="price">٤٤٠٠ ر.ي</span><button class="add-btn"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+        </div>
+
+        <!-- PIZZA -->
+        <div class="menu-card" data-cat="pizza">
+          <div class="menu-img-wrap">
+            <img src="images/pizza-khatib.jpg" alt="بيتزا الخطيب الملكية" />
+            <span class="menu-tag">بيتزا</span>
+          </div>
+          <div class="menu-info">
+            <h3>بيتزا الخطيب الملكية</h3>
+            <p>بيتزا كبيرة بالدجاج والجبن والصوص الخاص</p>
+            <div class="menu-footer"><span class="price">٣٥٠٠ ر.ي</span><button class="add-btn"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="pizza">
+          <div class="menu-img-wrap">
+            <img src="images/pizza-meat.jpg" alt="بيتزا اللحم" />
+            <span class="menu-tag">بيتزا</span>
+          </div>
+          <div class="menu-info">
+            <h3>بيتزا اللحم</h3>
+            <p>بيتزا باللحم المفروم والفلفل الألوان والجبن الذائب</p>
+            <div class="menu-footer"><span class="price">٤٠٠٠ ر.ي</span><button class="add-btn"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="pizza">
+          <div class="menu-img-wrap">
+            <img src="images/pizza-margarita.jpg" alt="بيتزا مرمريتا" />
+            <span class="menu-tag">بيتزا</span>
+          </div>
+          <div class="menu-info">
+            <h3>بيتزا مرمريتا</h3>
+            <p>بيتزا كلاسيكية بالطماطم والريحان والموزاريلا الطازجة</p>
+            <div class="menu-footer"><span class="price">٢٨٠٠ ر.ي</span><button class="add-btn"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+        </div>
+
+        <!-- SEA FOOD -->
+        <div class="menu-card" data-cat="sea">
+          <div class="menu-img-wrap">
+            <img src="images/fish-dirk.jpg" alt="سمك ديرك بروست" />
+            <span class="menu-tag">بحري</span>
+          </div>
+          <div class="menu-info">
+            <h3>سمك ديرك بروست</h3>
+            <p>سمك ديرك مقرمش بالتوابل مع الأرز وصلصة الليمون</p>
+            <div class="menu-footer"><span class="price">٤٠٠٠ ر.ي</span><button class="add-btn"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="sea">
+          <div class="menu-img-wrap">
+            <img src="images/shrimp.jpg" alt="جمبري بروست" />
+            <span class="menu-tag">بحري</span>
+          </div>
+          <div class="menu-info">
+            <h3>جمبري بروست</h3>
+            <p>جمبري طازج مقرمش بالتوابل اليمنية</p>
+            <div class="menu-footer"><span class="price">٥٠٠٠ ر.ي</span><button class="add-btn"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="sea">
+          <div class="menu-img-wrap">
+            <img src="images/fish-mawfa.jpg" alt="كيلو سمك موفى" />
+            <span class="menu-tag">بحري</span>
+          </div>
+          <div class="menu-info">
+            <h3>كيلو سمك موفى</h3>
+            <p>سمك موفى طازج مشوي أو مقلي بحسب الطلب</p>
+            <div class="menu-footer"><span class="price">٦٠٠٠ ر.ي</span><button class="add-btn"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+        </div>
+
+        <!-- SHAABI -->
+        <div class="menu-card" data-cat="shaabi">
+          <div class="menu-img-wrap">
+            <img src="images/saltah.jpg" alt="سلتة يمنية" />
+            <span class="menu-tag hot-tag">أصيل</span>
+          </div>
+          <div class="menu-info">
+            <h3>سلتة يمنية</h3>
+            <p>السلتة الشعبية الأصيلة بالحلبة والمرق الغني</p>
+            <div class="menu-footer"><span class="price">٨٠٠ ر.ي</span><button class="add-btn"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="shaabi">
+          <div class="menu-img-wrap">
+            <img src="images/areekah.jpg" alt="عريكة بالعسل" />
+            <span class="menu-tag">شعبي</span>
+          </div>
+          <div class="menu-info">
+            <h3>عريكة بالعسل</h3>
+            <p>عريكة يمنية محلية بالعسل والسمن البلدي الأصيل</p>
+            <div class="menu-footer"><span class="price">١٢٠٠ ر.ي</span><button class="add-btn"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="shaabi">
+          <div class="menu-img-wrap">
+            <img src="images/fahsah.jpg" alt="فحسة" />
+            <span class="menu-tag">شعبي</span>
+          </div>
+          <div class="menu-info">
+            <h3>فحسة</h3>
+            <p>فحسة يمنية تقليدية بأجود المكونات الطازجة</p>
+            <div class="menu-footer"><span class="price">١٠٠٠ ر.ي</span><button class="add-btn"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+        </div>
+
+        <!-- GRILLS -->
+        <div class="menu-card" data-cat="grills">
+          <div class="menu-img-wrap">
+            <img src="images/grills-mix.jpg" alt="مشكل مشاوي" />
+            <span class="menu-tag">مشوي</span>
+          </div>
+          <div class="menu-info">
+            <h3>مشكل مشاوي</h3>
+            <p>تشكيلة من الكباب واللحم والدجاج المشوي على الفحم</p>
+            <div class="menu-footer"><span class="price">٣٥٠٠ ر.ي</span><button class="add-btn"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="grills">
+          <div class="menu-img-wrap">
+            <img src="images/kabab-chicken.jpg" alt="كباب دجاج" />
+            <span class="menu-tag">مشوي</span>
+          </div>
+          <div class="menu-info">
+            <h3>كباب دجاج</h3>
+            <p>كباب دجاج مشوي بالتوابل الشرقية العطرية</p>
+            <div class="menu-footer"><span class="price">١٨٠٠ ر.ي</span><button class="add-btn"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+        </div>
+
+        <!-- SWEETS & DRINKS -->
+        <div class="menu-card" data-cat="sweets">
+          <div class="menu-img-wrap">
+            <img src="images/kunafah.jpg" alt="كنافة بالقشطة" />
+            <span class="menu-tag">حلويات</span>
+          </div>
+          <div class="menu-info">
+            <h3>كنافة بالقشطة</h3>
+            <p>كنافة شرقية بالقشطة والقطر وماء الورد</p>
+            <div class="menu-footer"><span class="price">١٠٠٠ ر.ي</span><button class="add-btn"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="sweets">
+          <div class="menu-img-wrap">
+            <img src="images/icecream.jpg" alt="آيس كريم ستار سبانيش" />
+            <span class="menu-tag">حلويات</span>
+          </div>
+          <div class="menu-info">
+            <h3>آيس كريم ستار سبانيش</h3>
+            <p>آيس كريم بالفواكه وتوبينج الشوكولاته والمكسرات</p>
+            <div class="menu-footer"><span class="price">٦٠٠ ر.ي</span><button class="add-btn"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="sweets">
+          <div class="menu-img-wrap">
+            <img src="images/juice.jpg" alt="عصير طازج" />
+            <span class="menu-tag">مشروبات</span>
+          </div>
+          <div class="menu-info">
+            <h3>عصير طازج</h3>
+            <p>تشكيلة من عصائر المانجو والبرتقال والفراولة الطازجة</p>
+            <div class="menu-footer"><span class="price">٥٠٠ ر.ي</span><button class="add-btn"><i class="fa-solid fa-plus"></i></button></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery-section" id="gallery">
+    <div class="container">
+      <p class="section-eyebrow">معرض الصور</p>
+      <h2 class="section-title">أطباقنا بالصور</h2>
+      <div class="gallery-grid">
+        <div class="gal-item gal-wide">
+          <img src="images/gallery-inside.jpg" alt="المطعم من الداخل" />
+          <div class="gal-overlay"><span>المطعم من الداخل</span></div>
+        </div>
+        <div class="gal-item">
+          <img src="images/gallery-broast.jpg" alt="بروست الخطيب" />
+          <div class="gal-overlay"><span>بروست الخطيب</span></div>
+        </div>
+        <div class="gal-item">
+          <img src="images/gallery-mandi.jpg" alt="مندي يمني" />
+          <div class="gal-overlay"><span>مندي يمني</span></div>
+        </div>
+        <div class="gal-item">
+          <img src="images/gallery-pizza.jpg" alt="بيتزا الخطيب" />
+          <div class="gal-overlay"><span>بيتزا الخطيب</span></div>
+        </div>
+        <div class="gal-item">
+          <img src="images/gallery-shawarma.jpg" alt="شاورما دجاج" />
+          <div class="gal-overlay"><span>شاورما دجاج</span></div>
+        </div>
+        <div class="gal-item gal-wide">
+          <img src="images/gallery-grills.jpg" alt="مشاوي فاخرة" />
+          <div class="gal-overlay"><span>مشاوي فاخرة</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DELIVERY BANNER -->
+  <section class="delivery-banner">
+    <div class="container">
+      <div class="delivery-content">
+        <div class="del-icon"><i class="fa-solid fa-motorcycle"></i></div>
+        <div class="del-text">
+          <h3>خدمة التوصيل متاحة</h3>
+          <p>نوصل لجميع أحياء صنعاء — اطلب الآن عبر الهاتف أو التطبيق</p>
+        </div>
+        <div class="del-numbers">
+          <a href="tel:777749224" class="del-num"><i class="fa-brands fa-whatsapp"></i> 777749224</a>
+          <a href="tel:777749225" class="del-num"><i class="fa-brands fa-whatsapp"></i> 777749225</a>
+          <a href="tel:400021" class="del-hotline">📞 400021</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <p class="section-eyebrow">تواصل معنا</p>
+      <h2 class="section-title">نحن في خدمتكم</h2>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="c-item">
+            <div class="c-icon"><i class="fa-solid fa-phone-volume"></i></div>
+            <div><h4>الخط الساخن</h4><p>400021</p></div>
+          </div>
+          <div class="c-item">
+            <div class="c-icon"><i class="fa-brands fa-whatsapp"></i></div>
+            <div><h4>واتساب</h4><p>777749224 / 777749225</p></div>
+          </div>
+          <div class="c-item">
+            <div class="c-icon"><i class="fa-solid fa-headset"></i></div>
+            <div><h4>خدمة العملاء</h4><p>777658888</p></div>
+          </div>
+          <div class="c-item">
+            <div class="c-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div><h4>الفروع</h4>
+              <p>شارع تعز — جولة ٤٥</p>
+              <p>الستين الغربي — أمام المستشفى الأوروبي</p>
+              <p>جسر المالية — أمام الجمارك</p>
+            </div>
+          </div>
+          <div class="c-item">
+            <div class="c-icon"><i class="fa-solid fa-share-nodes"></i></div>
+            <div>
+              <h4>تابعنا على</h4>
+              <div class="social-links">
+                <a href="#" title="فيسبوك"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" title="إنستغرام"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" title="تويتر"><i class="fa-brands fa-x-twitter"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="map-wrap">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3867.0!2d44.19!3d15.369!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1603db7f9d25f721%3A0x6c92574ad09bef0c!2z2YXYt9mF2LHYp9mF2KcgYWxraGF0ZWViLCA2MNin%2C%20%D8%B5%D9%86%D8%B9%D8%A7%D8%A1!5e0!3m2!1sar!2sym!4v1751000000000!5m2!1sar!2sym"
+            width="100%" height="100%" style="border:0;border-radius:16px;"
+            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-brand">
+        <span class="logo-num">١</span>
+        <span>مطاعم الخطيب</span>
+      </div>
+      <p class="footer-copy">© ٢٠٢٦ مطاعم الخطيب — جميع الحقوق محفوظة</p>
+      <p class="footer-social-handle">@alkateebres</p>
+      <p class="footer-dev">تصميم وتطوير <a href="https://wa.me/967782386972" target="_blank" rel="noopener" class="dev-name"><i class="fa-brands fa-whatsapp"></i> البراء عواضة</a></p>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP -->
+  <button class="back-top" id="backTop" title="العودة للأعلى"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <script src="script.js"></script>
+</body>
+</html>
